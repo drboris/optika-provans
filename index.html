@@ -323,6 +323,15 @@
     overflow:hidden; background:var(--paper-raised);
   }
   .map-block iframe{width:100%; height:100%; border:0; display:block;}
+  .map-link{display:block; width:100%; height:100%; position:relative;}
+  .map-link img{width:100%; height:100%; object-fit:cover; display:block;}
+  .map-hint{
+    position:absolute; left:12px; bottom:12px;
+    background:rgba(251,249,245,.94); border:1px solid var(--line-strong);
+    border-radius:8px; padding:6px 12px;
+    font-family:var(--mono); font-size:12px; letter-spacing:.02em; color:var(--ink);
+  }
+  .map-link:hover .map-hint{background:var(--honey);}
   @media(max-width:560px){ .map-block{aspect-ratio:4/3;} }
   .map-note{margin-top:12px; font-size:13.5px;}
   .map-note a{color:var(--sage-text); text-decoration:underline; text-underline-offset:3px;}
@@ -700,9 +709,11 @@
         </div>
       </dl>
       <div class="map-block">
-        <iframe src="https://yandex.ru/map-widget/v1/?ll=37.272383%2C55.834076&z=17&pt=37.272383,55.834076,pm2rdm&lang=ru_RU"
-                title="Карта: салон оптики «Прованс», Красногорск, бульвар Космонавтов, 1"
-                loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <a class="map-link" href="https://yandex.ru/maps/?ll=37.272383%2C55.834076&z=17&pt=37.272383,55.834076,pm2rdm"
+           target="_blank" rel="noopener" aria-label="Открыть расположение салона на Яндекс.Картах">
+          <img src="map-provans.png" alt="Карта: салон оптики «Прованс», Красногорск, бульвар Космонавтов, 1" width="650" height="450" loading="lazy">
+          <span class="map-hint">Открыть на Яндекс.Картах</span>
+        </a>
       </div>
       <p class="map-note"><a href="https://yandex.ru/maps/?rtext=~55.834076%2C37.272383&rtt=auto" target="_blank" rel="noopener">Построить маршрут в Яндекс.Картах →</a></p>
     </div>
