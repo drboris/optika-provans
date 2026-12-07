@@ -104,7 +104,7 @@
   nav{display:flex; gap:36px; align-items:center;}
   nav a{
     font-size:14px; text-decoration:none; color:var(--charcoal);
-    position:relative; padding:4px 0;
+    position:relative; padding:4px 0; white-space:nowrap;
   }
   nav a::after{
     content:''; position:absolute; left:0; bottom:0; width:0; height:1px; background:var(--plum);
@@ -123,9 +123,10 @@
   .btn-primary:hover{background:var(--honey-deep); transform:translateY(-1px);}
   .btn-ghost{border-color:var(--line-strong); color:var(--ink); background:transparent;}
   .btn-ghost:hover{border-color:var(--ink);}
-  .header-cta{display:flex; align-items:center; gap:18px;}
-  .phone-link{font-family:var(--mono); font-size:14px; color:var(--ink); text-decoration:none; display:none;}
-  @media(min-width:900px){ .phone-link{display:inline;} }
+  .header-cta{display:flex; align-items:center; gap:18px; flex-shrink:0;}
+  .phone-link{font-family:var(--mono); font-size:14px; color:var(--ink); text-decoration:none; display:none; white-space:nowrap;}
+  @media(min-width:1120px){ .phone-link{display:inline;} }
+  @media(max-width:1120px){ .nav-links{gap:24px;} }
   @media(max-width:900px){ .nav-links{display:none;} }
 
   /* ---------- HERO ---------- */
