@@ -139,8 +139,14 @@
     margin:18px 0 22px;
   }
   .hero h1 em{font-style:italic; color:var(--plum);}
-  .hero p.lead{
-    font-size:17px; color:#3d4a52; max-width:46ch; margin-bottom:32px;
+  .hero .lead{
+    display:flex; flex-direction:column; gap:13px;
+    font-size:15.5px; color:#3d4a52; max-width:54ch; margin-bottom:32px;
+  }
+  .hero .lead p{font-size:15.5px;}
+  .hero .lead .lead-opener{
+    font-family:var(--serif); font-size:19px; font-weight:500;
+    color:var(--ink); line-height:1.35;
   }
   .hero-actions{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:28px;}
   .hero-note{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); letter-spacing:.02em;}
@@ -360,9 +366,13 @@
     <div>
       <span class="eyebrow">Салон оптики «Прованс» · один магазин, тёплый приём</span>
       <h1>Оптика,<br>где вас <em>узнают в лицо</em></h1>
-      <p class="lead">Проверяем зрение у сертифицированного оптометриста, подбираем оправу под форму лица и делаем очки с линзами Hoya под рецепт — за один визит, по-домашнему спокойно.</p>
+      <div class="lead">
+        <p>Мы хотели создать место, куда приятно возвращаться. Где вас помнят, знают ваши предпочтения и относятся не как к очередному клиенту, а как к человеку, которому действительно хотят помочь.</p>
+        <p>Здесь не нужно разбираться в десятках сложных терминов и характеристик. Мы объясняем всё простым языком, внимательно подбираем очки и берём ответственность за результат на себя.</p>
+        <p>Именно поэтому к нам приезжают издалека и возвращаются годами. Потому что хорошие очки можно найти много где. А своё место в оптике найти сложнее.</p>
+      </div>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="https://dikidi.net/1860424" target="_blank" rel="noopener">Записаться на проверку зрения</a>
+        <a class="btn btn-primary" href="https://dikidi.net/1860424" target="_blank" rel="noopener">Записаться на консультацию</a>
         <a class="btn btn-ghost" href="#catalog">Смотреть линзы Hoya</a>
       </div>
       <div class="hero-note">Приём по записи · ежедневно, 11:00–19:00</div>

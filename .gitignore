@@ -8,6 +8,9 @@ log.txt
 # Локальные превью/скриншоты для проверки вёрстки
 .preview/
 
+# Артефакты встроенного браузера MultiTool (скриншоты, выгрузки)
+.multitool/
+
 # Системный мусор Windows / macOS
 Thumbs.db
 desktop.ini
